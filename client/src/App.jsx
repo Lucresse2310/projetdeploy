@@ -3,7 +3,7 @@ import viteLogo from "/vite.svg";
 import "./App.css";
 import { useEffect, useState } from "react";
 import axios from "axios";
-import { API_BAE_URL } from "./config/api";
+import { API_BASE_URL } from "./config/api";
 
 function App() {
   const [users, setUsers] = useState([]);
