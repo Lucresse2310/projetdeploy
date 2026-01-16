@@ -1,0 +1,1 @@
+export const API_BAE_URL = "https://projetdeploy-1-v5kf.onrender.com/";
